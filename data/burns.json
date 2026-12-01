@@ -10398,5 +10398,57 @@
     "remainingSupplyRaw": "978796199335622335712538602",
     "remainingSupplyFormatted": "978.8M AJNA",
     "etherscanUrl": "https://etherscan.io/tx/0x734878c8e70ef799484298b3f19170f7e869453c37ba24d545f44c23e689f09b"
+  },
+  {
+    "transactionHash": "0x5764c807a4fa0b3f895bc1959a1e1b787b7d374d03184e54b5276b17a34d4923",
+    "blockNumber": 26535449,
+    "timestamp": 1796130335,
+    "date": "Dec 1, 2026",
+    "amountBurnedRaw": "7362806868571867203574",
+    "amountBurnedFormatted": "7.4K AJNA",
+    "cumulativeBurnedRaw": "21211163471246236154664972",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978788836528753763845335028",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0x5764c807a4fa0b3f895bc1959a1e1b787b7d374d03184e54b5276b17a34d4923"
+  },
+  {
+    "transactionHash": "0xfe0780008d12fea1bb343496a4901a8c9b69183afebe3819249b801ba2d89840",
+    "blockNumber": 26535459,
+    "timestamp": 1796130455,
+    "date": "Dec 1, 2026",
+    "amountBurnedRaw": "10360281783284834489560",
+    "amountBurnedFormatted": "10.4K AJNA",
+    "cumulativeBurnedRaw": "21221523753029520989154532",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978778476246970479010845468",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0xfe0780008d12fea1bb343496a4901a8c9b69183afebe3819249b801ba2d89840"
+  },
+  {
+    "transactionHash": "0xfb0acd910a6d30650a459bb4e5d98fc3c2a6b3131e6e00f55ae0459bb2cc63d0",
+    "blockNumber": 26535459,
+    "timestamp": 1796130455,
+    "date": "Dec 1, 2026",
+    "amountBurnedRaw": "10343579558792344900526",
+    "amountBurnedFormatted": "10.3K AJNA",
+    "cumulativeBurnedRaw": "21231867332588313334055058",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978768132667411686665944942",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0xfb0acd910a6d30650a459bb4e5d98fc3c2a6b3131e6e00f55ae0459bb2cc63d0"
+  },
+  {
+    "transactionHash": "0xb8031cbfdf0826c272e4684e42da4921ef083dadd1d279e03a096a4d4ef69463",
+    "blockNumber": 26535490,
+    "timestamp": 1796130827,
+    "date": "Dec 1, 2026",
+    "amountBurnedRaw": "821124118602091814828",
+    "amountBurnedFormatted": "821.1 AJNA",
+    "cumulativeBurnedRaw": "21232688456706915425869886",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978767311543293084574130114",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0xb8031cbfdf0826c272e4684e42da4921ef083dadd1d279e03a096a4d4ef69463"
   }
 ]
