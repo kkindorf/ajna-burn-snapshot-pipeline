@@ -10450,5 +10450,31 @@
     "remainingSupplyRaw": "978767311543293084574130114",
     "remainingSupplyFormatted": "978.8M AJNA",
     "etherscanUrl": "https://etherscan.io/tx/0xb8031cbfdf0826c272e4684e42da4921ef083dadd1d279e03a096a4d4ef69463"
+  },
+  {
+    "transactionHash": "0x06c81dab68018bd3d3857d1835caaff00ec0abde425a6be30b60ec8c63c32f2e",
+    "blockNumber": 26543311,
+    "timestamp": 1796225039,
+    "date": "Dec 2, 2026",
+    "amountBurnedRaw": "959624543248843171896",
+    "amountBurnedFormatted": "959.6 AJNA",
+    "cumulativeBurnedRaw": "21233648081250164269041782",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978766351918749835730958218",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0x06c81dab68018bd3d3857d1835caaff00ec0abde425a6be30b60ec8c63c32f2e"
+  },
+  {
+    "transactionHash": "0x51df3949e05a2f6668eea4215def91bb12cf7c27b2a0e6bb463d0a33c00ba075",
+    "blockNumber": 26543357,
+    "timestamp": 1796225591,
+    "date": "Dec 2, 2026",
+    "amountBurnedRaw": "4752146759420182641354",
+    "amountBurnedFormatted": "4.8K AJNA",
+    "cumulativeBurnedRaw": "21238400228009584451683136",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978761599771990415548316864",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0x51df3949e05a2f6668eea4215def91bb12cf7c27b2a0e6bb463d0a33c00ba075"
   }
 ]
