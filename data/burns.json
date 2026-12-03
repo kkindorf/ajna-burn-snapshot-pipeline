@@ -10476,5 +10476,44 @@
     "remainingSupplyRaw": "978761599771990415548316864",
     "remainingSupplyFormatted": "978.8M AJNA",
     "etherscanUrl": "https://etherscan.io/tx/0x51df3949e05a2f6668eea4215def91bb12cf7c27b2a0e6bb463d0a33c00ba075"
+  },
+  {
+    "transactionHash": "0x8d7ec2d0a967ec23d29fc79a695c0228a299e48aa4f94a0ebeb1d6ce440f6bcb",
+    "blockNumber": 26545634,
+    "timestamp": 1796253023,
+    "date": "Dec 2, 2026",
+    "amountBurnedRaw": "2092027625455142899857",
+    "amountBurnedFormatted": "2.1K AJNA",
+    "cumulativeBurnedRaw": "21240492255635039594582993",
+    "cumulativeBurnedFormatted": "21.2M AJNA",
+    "remainingSupplyRaw": "978759507744364960405417007",
+    "remainingSupplyFormatted": "978.8M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0x8d7ec2d0a967ec23d29fc79a695c0228a299e48aa4f94a0ebeb1d6ce440f6bcb"
+  },
+  {
+    "transactionHash": "0x9c7d163336d5165afdd425688e8e13b539ab2a5de953a0f1f13caa7081f94d5b",
+    "blockNumber": 26547981,
+    "timestamp": 1796281259,
+    "date": "Dec 3, 2026",
+    "amountBurnedRaw": "18312619159052047992838",
+    "amountBurnedFormatted": "18.3K AJNA",
+    "cumulativeBurnedRaw": "21258804874794091642575831",
+    "cumulativeBurnedFormatted": "21.3M AJNA",
+    "remainingSupplyRaw": "978741195125205908357424169",
+    "remainingSupplyFormatted": "978.7M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0x9c7d163336d5165afdd425688e8e13b539ab2a5de953a0f1f13caa7081f94d5b"
+  },
+  {
+    "transactionHash": "0x8d0d5fbaf30c7868ce4dbc9aee15d42573052d10d0536a400d9884520e491d75",
+    "blockNumber": 26548442,
+    "timestamp": 1796286803,
+    "date": "Dec 3, 2026",
+    "amountBurnedRaw": "1600000000000000000000",
+    "amountBurnedFormatted": "1.6K AJNA",
+    "cumulativeBurnedRaw": "21260404874794091642575831",
+    "cumulativeBurnedFormatted": "21.3M AJNA",
+    "remainingSupplyRaw": "978739595125205908357424169",
+    "remainingSupplyFormatted": "978.7M AJNA",
+    "etherscanUrl": "https://etherscan.io/tx/0x8d0d5fbaf30c7868ce4dbc9aee15d42573052d10d0536a400d9884520e491d75"
   }
 ]
